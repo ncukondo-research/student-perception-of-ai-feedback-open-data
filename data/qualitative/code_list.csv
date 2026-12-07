@@ -1,0 +1,156 @@
+code_id,code_ja,code_en,n_segments
+C001,AIという発信源に対する軽視,Dismissal of AI as a feedback source,1
+C002,AIによる一般的な学習法の示唆,Generic study strategy suggestions by AI,1
+C003,AIによる網羅的な指摘,Comprehensive but exhaustive comments by AI,2
+C004,AIによる網羅的な記述,Exhaustive descriptions by AI,2
+C005,AIによる記述の違和感,Unease with AI writing style,1
+C006,AIの人間的模倣への拒否感,Rejection of AI mimicking human communication,2
+C007,AIの評価基準の察知,Detecting AI's evaluation criteria,1
+C008,AIへの信用の乏しさ,Lack of trust in AI,2
+C009,AIコメントの軽視,Dismissal of AI comments,1
+C010,AIフィードバックにおける連続性の欠如,Lack of continuity in AI feedback,1
+C011,AIフィードバックによる嬉しい感情,Positive emotions from AI feedback,2
+C012,AIフィードバックによる実習のリズム付け,AI feedback providing rhythm to clerkship,1
+C013,AIフィードバックの抽象性,Abstractness of AI feedback,2
+C014,AIフィードバックの長さ,Length of AI feedback,1
+C015,AIフィードバック文面の表面的な妥当性,Superficial validity of AI feedback text,1
+C016,PNP型のフィードバックモデルを使うことによる受け入れやすさ,Acceptability through praise-critique-praise feedback model,1
+C017,きっちりした人,Persona of a meticulous person,1
+C018,ごく短い時間での記述,Writing in a very short time,1
+C019,ニーズへの不一致,Mismatch with learner needs,1
+C020,フィードバック提供者が指導医であることの影響力,Influence of the feedback provider being the supervisor,3
+C021,フィードバック提供者との関わりの薄さ,Limited interaction with the feedback provider,1
+C022,フィードバック提供者と実際の指導者の不一致,Disconnect between feedback provider and actual supervisor,1
+C023,ポジティブなコメントへの承認感,Sense of validation from positive comments,3
+C024,ポジティブフィードバックによる承認感,Sense of validation through positive feedback,1
+C025,予想外の文調に対する戸惑い,Bewilderment at unexpected tone,1
+C026,人としての親近感,Sense of personal familiarity,1
+C027,人に比べて影響力の相対的な小ささ,Relatively less influence compared to humans,1
+C028,人間による記録の網羅の難しさ,Difficulty for humans to cover all points in records,1
+C029,人間のコメント量との良好な補完性,Good complementarity with volume of human comments,1
+C030,人間味の欠如,Lack of humanness,1
+C031,以前の記載内容を反映した応答,Response reflecting previous log entries,1
+C032,個別性の実感,Sense of personalisation,1
+C033,元気な人物のようなコメント,Persona of an energetic person,2
+C034,共有経験に基づいたフィードバックによる行動への影響,Behavioural impact of feedback based on shared experience,1
+C035,具体的な指摘に対する喜び,Joy at specific comments,1
+C036,再会する提供者からの従属力,Accountability from a provider one will meet again,1
+C037,効果的な記載を促す指摘,Comments that promote effective log writing,1
+C038,医学知識の実装による活用の拡張性,Expanded utility through implementation of medical knowledge,1
+C039,即時的な誤りの是認に対する非人間感,Inhuman impression from instant error concession,1
+C040,否定を用いない正論を繰り返す非人間的コミュニケーション,Inhuman communication of repeating correct arguments without negation,1
+C041,噛み合わない通知による記載意欲の減退,Decreased motivation from ill-timed notifications,1
+C042,学びの指摘と従属への誘導のギャップ,Gap between pointing out learning and driving compliance,1
+C043,学習継続への勇気づけ,Encouragement for continued learning,1
+C044,学習者自身の記載の反映による偏り,Bias from AI reflecting only the learner's own writing,1
+C045,定期接触による親しみやすさの養成,Developing familiarity through regular contact,1
+C046,定期的接触への好意的印象,Favourable impression of regular contact,2
+C047,実習内容の記憶の定着への貢献,Contribution to retention of clerkship content,1
+C048,実習環境と指摘内容の乖離,Discrepancy between clerkship environment and feedback content,2
+C049,実習経験に対して相対的過剰な改善要求,Excessive improvement demands relative to clerkship experience,2
+C050,実習経験の言語化の難しさ,Difficulty verbalising clerkship experiences,2
+C051,実践経験の乏しさに由来する記載の困難感,Difficulty writing due to limited hands-on experience,1
+C052,対面で会う指導医の影響力,Influence of face-to-face contact with supervisor,1
+C053,対面で接する提供者による言葉の影響力,Influence of words from a provider met in person,2
+C054,専門家としての知識,Expertise-based knowledge,1
+C055,専門家としての視点,Expert perspective,1
+C056,専門知識のない専属者のようなコメント,Persona of a dedicated but non-expert commentator,1
+C057,少ない受け取り頻度による印象の薄さ,Faint impression due to infrequent receipt,1
+C058,従属させる力の欠如,Lack of power to compel compliance,1
+C059,従属への誘導の力不足,Insufficient power to drive compliance,1
+C060,情報取得が中心の実習,Clerkship centred on information gathering,2
+C061,想定以上の基準,Standards exceeding expectations,1
+C062,承認コメントの白々しさ,Perceived hollowness of affirming comments,1
+C063,指導医からの短いフィードバック,Brief feedback from supervisor,1
+C064,指導医という発信源に対する重視,Valuing the supervisor as a feedback source,1
+C065,指導医によるポイントをしぼった記述,Focused comments by supervisor,1
+C066,指導医による共有経験に基づいたフィードバック,Supervisor feedback based on shared experience,1
+C067,指導医による医学への興味喚起,Supervisor sparking interest in medicine,1
+C068,指導医による多様な情報源の活用,Supervisor drawing on diverse information sources,1
+C069,指導医による学習の促し,Supervisor prompting further learning,1
+C070,指導医による実習での観察に基づいたフィードバック,Supervisor feedback based on direct observation during clerkship,1
+C071,指導医による専門家としての問い,Expert questioning by supervisor,1
+C072,指導医による専門的な言葉の使用,Use of specialised language by supervisor,1
+C073,指導医による深い学習の促し,Supervisor promoting deep learning,1
+C074,指導医による短い記述,Brief writing by supervisor,1
+C075,指導医による簡潔な記述,Concise writing by supervisor,1
+C076,指導医による継続的な支援,Ongoing support from supervisor,1
+C077,指導医のコメントの相対的影響力の実感,Perceived relative influence of supervisor comments,3
+C078,指導医の支援,Supervisor support,1
+C079,指導医の直接観察による動機づけ,Motivation through direct observation by supervisor,1
+C080,指導医の見てくれている感,Feeling of being watched over by supervisor,1
+C081,指導医フィードバックでの文脈にあった知識提供,Context-appropriate knowledge provision in supervisor feedback,1
+C082,指導医フィードバックによる具体的な行動の示唆,Concrete action suggestions from supervisor feedback,1
+C083,指導医フィードバックの具体性,Specificity of supervisor feedback,2
+C084,指摘内容に対する納得感,Agreement with the content of comments,1
+C085,指示的フィードバックに対する肯定的受容,Positive reception of directive feedback,1
+C086,振り返りの促進効果,Effect of promoting reflection,1
+C087,振り返りの記録としての意義,Value as a record for reflection,1
+C088,支援的な内容の具体性,Specificity of supportive content,1
+C089,教員のフィードバックとの差異の不可知,Inability to distinguish AI from instructor feedback,1
+C090,文章の長さに対する当惑,Bewilderment at the length of text,1
+C091,文章化した指摘への驚き,Surprise at receiving written-out comments,1
+C092,文脈の読み取りの浅さに対する違和感,Unease at shallow contextual reading,1
+C093,文脈外のステレオタイプを持った人間,Persona of an outsider with stereotypical assumptions,1
+C094,文調による影響の否定,Denial of tone affecting behaviour,1
+C095,文量に対する驚き,Surprise at the volume of text,1
+C096,既知の内容の繰り返しに対する辟易,Weariness from repetition of known content,1
+C097,明快なコメントによる行動変容,Behavioural change from clear comments,1
+C098,有効性の低い助言,Low-utility advice,1
+C099,杓子定規な人物のようなコメント,Persona of a rigid rule-follower,1
+C100,概略の掴みやすさ,Ease of grasping the overview,1
+C101,機械による指摘の印象の拭えなさ,Persistent impression of being corrected by a machine,2
+C102,淡々とした人物のようなコメント,Persona of a matter-of-fact person,1
+C103,漸進的改善の承認による動機づけの向上,Increased motivation from acknowledgement of incremental improvement,1
+C104,無難なアドバイス,Safe and generic advice,1
+C105,現実に実施困難な指摘,Impractical suggestions,1
+C106,的確な指摘への納得,Agreement with accurate comments,2
+C107,直接の関係性がない人物,Person with no direct relationship,1
+C108,知識の追加,Addition of knowledge,1
+C109,短い時間での経験記録記載,Writing experience logs in a short time,2
+C110,短い記述時間,Short writing time,1
+C111,短時間での経験記録記載,Brief experience log entries,1
+C112,積極的提案に対する高い受容性,High receptivity to proactive suggestions,1
+C113,簡潔的かつ一般的な言葉の使用,Use of simple and general language,1
+C114,細かすぎる目標設定による動機づけの減退,Decreased motivation from overly detailed goal-setting,1
+C115,細分化された過度の要求,Excessive fragmented demands,1
+C116,経験に対する包括的内省の補助,Support for comprehensive reflection on experience,1
+C117,継続性による観察されている実感,Feeling observed through continuity,1
+C118,総括的評価への活用されることの恐れ,Fear of being used for summative assessment,1
+C119,臨床的な観点からの示唆,Suggestions from a clinical perspective,1
+C120,自己記録の完成度による無益感,Sense of futility when own records are already complete,1
+C121,行動変容への影響力の小ささ,Limited influence on behavioural change,3
+C122,行動改善での充足感,Sense of fulfilment from behavioural improvement,1
+C123,行動改善への意識,Awareness of behavioural improvement,1
+C124,補完的な指摘が長所であるという認識,Recognition that complementary comments are a strength,1
+C125,褒めるのが指導医であることの影響力,Influence of praise coming from a supervisor,1
+C126,要求の細かさによる負担感,Burden from granularity of demands,1
+C127,見学・介助を主とする実習,Clerkship centred on observation and assistance,3
+C128,見学・介助中心の実習,Observation- and assistance-centred clerkship,2
+C129,見学中心の実習,Observation-centred clerkship,8
+C130,見学中心の臨床実習,Observation-centred clinical clerkship,1
+C131,見学型の実習,Observation-type clerkship,1
+C132,記載のリマインダーとしてのAIフィードバック,AI feedback as a reminder to write,1
+C133,記載の推奨に対する好印象,Favourable impression of encouragement to write,1
+C134,記載への指摘を通した行動の変容,Behavioural change through comments on writing,1
+C135,記載内容を反映した応答,Response reflecting the content of logs,1
+C136,記載時の記憶の喚起,Recall of experiences triggered by writing,1
+C137,記載時間に比しての過度な要求による負担感,Burden from excessive demands relative to writing time,1
+C138,記載継続への勇気づけ,Encouragement to continue writing,1
+C139,記述量を要求されることへの違和感,Discomfort at being expected to write more,3
+C140,記録の累積による振り返りの促進,Promotion of reflection through accumulated records,1
+C141,記録を前提とした行動変容への誘導,Behavioural nudge premised on keeping records,1
+C142,記録を読み込む人,Persona of a thorough reader of records,1
+C143,評価の立場性と指示への従属の関係,Relationship between evaluative authority and compliance,1
+C144,誤ちの指摘の有用感,Perceived usefulness of error correction,1
+C145,読み応えのあるコメント,Substantive and engaging comments,1
+C146,賞賛のコメントへの違和感,Discomfort with praise from AI,1
+C147,通知によるフィードバックの存在認識,Awareness of feedback through notifications,1
+C148,通知による記載の思い出し,Reminder to write triggered by notifications,1
+C149,通知に惹起されるコメントの読み返しと振り返りの促進,Re-reading and reflection prompted by notifications,1
+C150,通知連絡による受動的な発覚,Passive discovery through notification,1
+C151,過剰な指摘に対する受容性の低下,Decreased receptivity to excessive comments,1
+C152,過剰な改善要求,Excessive improvement demands,1
+C153,過度な要求とそれに対する苛立ち,Excessive demands and resulting frustration,1
+C154,関連性の乏しさに由来する無視,Disregard due to lack of relevance,1
+C155,非人間による指摘への抵抗感,Resistance to being corrected by a non-human,1
